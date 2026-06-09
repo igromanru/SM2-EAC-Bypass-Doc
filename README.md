@@ -6,10 +6,12 @@ When Space Marine 2 starts, it checks if EAC is running and whether certain file
 If it finds modifications, it goes into **modded files** mode.  
 Another check is for mods: if the game finds files in the *mods* directory, it goes into **mods detected** mode.
 ## Description
-My EAC Bypass currently patches ONLY the **modded files** detection, which allows you to start the game without EAC and play **Campaign** or **private PvE** games without losing progress.  
+My EAC Bypass currently patches ONLY the **modded files** detection, which allows you to start the game without EAC and play online **Campaign** or **private PvE** games without losing progress.  
 During this time you can cheat as you like.  
 
-**Clarification:** It means it only allows you to play online as long as the game server runs on your PC, which seems to only be the case when you play alone! As soon as you invite friends or allow others to join, the game seems to send you to a dedicated server, and EAC will kick you out of the server after a few minutes.
+According to the latest information, it seems like it's possible to play with friends if all have the Bypass installed and start the game without EAC.  
+Further testing is required, which you have to do yourself, since I don't even have the game installed anymore.  
+
 ## How to use
 1. Download **SM2-EAC-Bypass_v(x.y.z).zip** archive from latest [release](https://github.com/igromanru/SM2-EAC-Bypass-Doc/releases).
 2. Extract the archive somewhere and copy and replace **Warhammer 40000 Space Marine 2.exe** and **SM2-EAC-Patcher.exe** into the root directory of the game.  
