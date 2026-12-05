@@ -6,11 +6,15 @@ When Space Marine 2 starts, it checks if EAC is running and whether certain file
 If it finds modifications, it goes into **modded files** mode.  
 Another check is for mods: if the game finds files in the *mods* directory, it goes into **mods detected** mode.
 ## Description
-My EAC Bypass currently patches ONLY the **modded files** detection, which allows you to start the game without EAC and play online **Campaign** or **private PvE** games without losing progress.  
+My EAC Bypass **v2** now patches **both** detection checks: the **modded files** detection and the **mods detected** detection.  
+This allows you to start the game without EAC and with mods installed, while still playing online **Campaign** or **private PvE** games without losing progress.  
 During this time you can cheat as you like.  
 
+> **v1** only patched the **modded files** check, so installing mods still put the game into **mods detected** mode.  
+> **v2** also patches the **mods detected** check, so mods no longer trigger that mode either.
+
 According to the latest information, it seems like it's possible to play with friends if all have the Bypass installed and start the game without EAC.  
-Further testing is required, which you have to do yourself, since I don't even have the game installed anymore.  
+But I haven't tested it myself.
 
 ## How to use
 1. Download **SM2-EAC-Bypass_v(x.y.z).zip** archive from latest [release](https://github.com/igromanru/SM2-EAC-Bypass-Doc/releases).
@@ -48,7 +52,8 @@ See [How to use](#how-to-use) section above.
 ## Cheat Engine Guide
 I was planning to write a guide on what is possible to do with Cheat Engine in the game, but I lost the interest in the game before that.  
 For now, I have made Custom Types and a series of video tutorials for a few things.  
-Credits go to people in the [Warhammer 40,000: Space Marine 2 Trainer Thread](https://fearlessrevolution.com/viewtopic.php?f=5&t=31139) who found out how to find values easy in the game with group-search and [doobiedoo](https://fearlessrevolution.com/memberlist.php?mode=viewprofile&u=63962) who contributed, bundled the information and keeps the thread alive for new players.
+Credits go to people in the [Warhammer 40,000: Space Marine 2 Trainer Thread](https://fearlessrevolution.com/viewtopic.php?f=5&t=31139) who found out how to find values easy in the game with group-search and [doobiedoo](https://fearlessrevolution.com/memberlist.php?mode=viewprofile&u=63962) who contributed, bundled the information and keeps the thread alive for new players.  
+**Disclaimer 05.12.2026:** The guides might be slightly outdated now. I haven't touched the game itself for a long time.
 
 ### Custom Types
 **SM2 Default Type** for values that are stored as `value * 8 + 1`.  
