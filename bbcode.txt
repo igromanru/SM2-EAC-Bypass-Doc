@@ -6,7 +6,7 @@ If it finds modifications, it goes into [b]modded files[/b] mode.
 Another check is for mods: if the game finds files in the [i]mods[/i] directory, it goes into [b]mods detected[/b] mode.
 
 [size=150][b]Description[/b][/size]
-My EAC Bypass after [b]v2[/b] now patches [b]both[/b] detection checks: the [b]modded files[/b] detection and the [b]mods detected[/b] detection.  
+My EAC Launcher/Bypass after [b]v2[/b] now patches [b]both[/b] detection checks: the [b]modded files[/b] detection and the [b]mods detected[/b] detection.  
 This allows you to start the game without EAC and with mods installed, while still playing online [b]Campaign[/b] or [b]private PvE[/b] games without losing progress.  
 During this time you can cheat as you like.  
 > [b]v1[/b] only patched the [b]modded files[/b] check, so installing mods still put the game into [b]mods detected[/b] mode.  
@@ -18,12 +18,12 @@ But I haven't tested it myself.
 
 [size=150][b]How to install[/b][/size]
 [b][size=120]Steam[/size][/b]
-1. Download [b]SM2-EAC-Launcher_v(x.y.z)_Steam.zip[/b] archive from latest [url=https://github.com/igromanru/SM2-EAC-Bypass-Doc/releases]release[/url].
+1. Download the latest [b]SM2-EAC-Launcher_v(x.y.z)_Steam.zip[/b] archive. (Password: [i]fearless[/i])
 2. Extract the archive somewhere and copy and replace [b]Warhammer 40000 Space Marine 2.exe[/b] in the game's installation directory with the downloaded one.  
    Default path: C:\Program Files (x86)\Steam\steamapps\common\Space Marine 2\
 
 [b][size=120]Xbox / Gamepass[/size][/b]
-1. Download [b]SM2-EAC-Launcher_v(x.y.z)_Xbox.zip[/b] archive from latest [url=https://github.com/igromanru/SM2-EAC-Bypass-Doc/releases]release[/url].
+1. Download the latest [b]SM2-EAC-Launcher_v(x.y.z)_Xbox.zip[/b] archive. (Password: [i]fearless[/i])
 2. In the game's installation directory, rename the [b]start_protected_game.exe[/b] to [b]start_protected_game_.exe[/b]  
    Common path: C:\XboxGames\Warhammer 40,000- Space Marine 2\
 3. Extract the archive somewhere and copy my launcher [b]start_protected_game.exe[/b] into the game's installation directory.
@@ -38,7 +38,7 @@ But I haven't tested it myself.
    [b]Cancel[/b] - Will cancel the start  
    [spoiler=screenshot][img]https://github.com/igromanru/SM2-EAC-Bypass-Doc/raw/master/Resources/images/MsgBox.png[/img][/spoiler]
 3. Choose [b]No[/b] to start without EAC and patch the game.  
-4. Done. You can use Cheat Engine, [url=https://www.wemod.com/cheats/warhammer-40000-space-marine-2-trainers]WeMod[/url] or whatever you want now, but don't try to join public games or PvP, you will be kicked out.  
+4. Done. You can use Cheat Engine, other cheating tools and mods.
 
 [size=150][b]Troubleshooting[/b][/size]
 [b][size=120]What to do if the game detects "modded files" when starting with EAC[/size][/b]
