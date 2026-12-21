@@ -17,7 +17,7 @@ During this time you can cheat as you like.
 According to the latest information, it seems like it's possible to play with friends if all have the Bypass installed and start the game without EAC.  
 But I haven't tested it myself.
 
-## How to use install
+## How to install
 ### Steam
 1. Download **SM2-EAC-Launcher_v(x.y.z)_Steam.zip** archive from latest [release](https://github.com/igromanru/SM2-EAC-Bypass-Doc/releases).
 2. Extract the archive somewhere and copy and replace **Warhammer 40000 Space Marine 2.exe** in the game's installation directory with the downloaded one.   
@@ -27,7 +27,7 @@ But I haven't tested it myself.
 1. Download **SM2-EAC-Launcher_v(x.y.z)_Xbox.zip** archive from latest [release](https://github.com/igromanru/SM2-EAC-Bypass-Doc/releases).
 2. In the game's installation directory, rename the **start_protected_game.exe** to **start_protected_game_.exe**   
 Common path: `C:\XboxGames\Warhammer 40,000- Space Marine 2\`  
-4. Extract the archive somewhere and copy my launcher **start_protected_game.exe** in the game's installation directory.   
+3. Extract the archive somewhere and copy my launcher **start_protected_game.exe** into the game's installation directory.   
 
 ### Hint
 You will have to reinstall the launcher after each game update!
@@ -50,7 +50,7 @@ You will have to reinstall the launcher after each game update!
 Right-click on the game in Steam, choose `Properties...`, open the `Installed Files` tab and execute **Verify integrity of the game files**.  
 ![Verify integrity](./Resources/images/verify_integrity.png)  
 
-*If you're not on Steam, use google to find out how to verify the file integrity there.*  
+*If you're not on Steam, use Google to find out how to verify the file integrity there.*  
 Then, even while it's running, open `/(game directory)/EasyAntiCheat/` directory and delete the `Settings.bak`, if it exists.  
 After the integrity check is done, reinstall the EAC Launcher and Patcher.
 
@@ -61,16 +61,16 @@ See [How to use](#how-to-use) section above.
 ## Cheat Engine Guide
 I was planning to write a guide on what is possible to do with Cheat Engine in the game, but I lost the interest in the game before that.  
 For now, I have made Custom Types and a series of video tutorials for a few things.  
-Credits go to people in the [Warhammer 40,000: Space Marine 2 Trainer Thread](https://fearlessrevolution.com/viewtopic.php?f=5&t=31139) who found out how to find values easy in the game with group-search and [doobiedoo](https://fearlessrevolution.com/memberlist.php?mode=viewprofile&u=63962) who contributed, bundled the information and keeps the thread alive for new players.  
+Credits go to people in the [Warhammer 40,000: Space Marine 2 Trainer Thread](https://fearlessrevolution.com/viewtopic.php?f=5&t=31139) who found out how to find values easily in the game with group-search and [doobiedoo](https://fearlessrevolution.com/memberlist.php?mode=viewprofile&u=63962) who contributed, bundled the information and keeps the thread alive for new players.  
 **Disclaimer 05.12.2026:** The guides might be slightly outdated now. I haven't touched the game itself for a long time.
 
 ### Custom Types
 **SM2 Default Type** for values that are stored as `value * 8 + 1`.  
-**SM2 None-Zero Type** for `(value - 1) * 8 + 1`.  
+**SM2 Non-Zero Type** for `(value - 1) * 8 + 1`.  
 https://gist.github.com/igromanru/722acaf7c94dd4ca83f0d86c5490dded
 
 ### Video Tutorials
-- [How to install and use custom](https://www.youtube.com/watch?v=XJwlXrdPnzM)  
+- [How to install and use custom types](https://www.youtube.com/watch?v=XJwlXrdPnzM)  
 - [Currencies group search](https://www.youtube.com/watch?v=4hM799UBrA0)
 - [Weapon Exp and Mastery Points group search](https://www.youtube.com/watch?v=3ru4vzSkQi8)
 - [Class Level, Prestige and Experience group-search](https://www.youtube.com/watch?v=rpHXMpDjk00)
