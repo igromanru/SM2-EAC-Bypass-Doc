@@ -43,7 +43,7 @@ You will have to reinstall the launcher after each game update!
 
    ![MsgBox](./Resources/images/MsgBox.png)
 3. Choose **No** to start without EAC and patch the game.  
-4. Done. You can use Cheat Engine, [WeMod](https://www.wemod.com/cheats/warhammer-40000-space-marine-2-trainers) or whatever you want now, but don't try to join public games or PvP, you will be kicked out.  
+4. Done. You can use Cheat Engine, [WeMod](https://www.wemod.com/cheats/warhammer-40000-space-marine-2-trainers), other cheating tools and mods, but don't try to join public games or PvP, you will be kicked out.  
 
 ## Troubleshooting
 ### What to do if the game detects "modded files" when starting with EAC
