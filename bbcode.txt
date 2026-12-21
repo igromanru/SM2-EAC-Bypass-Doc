@@ -1,0 +1,61 @@
+[size=150][b]Introduction[/b][/size]
+Usually, games that can be played offline can be started without AntiCheat and EasyAntiCheat supports this as well.    
+It's up to the developers to add extra checks for whether EasyAntiCheat is running.
+When Space Marine 2 starts, it checks if EAC is running and whether certain files were modified (hash comparison).    
+If it finds modifications, it goes into [b]modded files[/b] mode.  
+Another check is for mods. If the game finds files in the [i]mods[/i] directory, it goes into [b]mods detected[/b] mode.
+
+[size=150][b]Description[/b][/size]
+My EAC Bypass [b]v2[/b] now patches [b]both[/b] detection checks: the [b]modded files[/b] detection and the [b]mods detected[/b] detection.  
+This allows you to start the game without EAC and with mods installed, while still playing online [b]Campaign[/b] or [b]private PvE[/b] games without losing progress.  
+During this time you can cheat as you like.  
+> [b]v1[/b] only patched the [b]modded files[/b] check, so installing mods still put the game into [b]mods detected[/b] mode.  
+> [b]v2[/b] also patches the [b]mods detected[/b] check, so mods no longer trigger that mode either.
+
+According to the latest information, it seems like it's possible to play with friends if all have the Bypass installed and start the game without EAC.  
+But I haven't tested it myself.
+
+[size=150][b]How to use[/b][/size]
+1. Download [b]SM2-EAC-Bypass_v(x.y.z).zip[/b] archive from bottom of the post.
+2. Extract the archive somewhere and copy and replace [b]Warhammer 40000 Space Marine 2.exe[/b] and [b]SM2-EAC-Patcher.exe[/b] into the root directory of the game.  
+   For Steam it's like: C:\Program Files (x86)\Steam\steamapps\common\Space Marine 2\
+   [b]Hint:[/b] You can create a back-up copy of the original [b]Warhammer 40000 Space Marine 2.exe[/b] first, but it's not needed.  
+   [b]Hint 2:[/b] You will have to replace the Launcher (Warhammer 40000 Space Marine 2.exe) after each game update.
+3. Launch the game as always, from Steam or wherever you have it from. 
+4. A MessageBox should appear. Select one:  
+   [b]Yes[/b] - Will start the game normally, with EAC and you will be able to play online  
+   [b]No[/b] - Will start the Patcher and the game without EAC
+   [b]Cancel[/b] - Will cancel the start
+   [spoiler=screenshot][img]https://github.com/igromanru/SM2-EAC-Bypass-Doc/raw/master/Resources/images/MsgBox.png[/img][/spoiler]
+5. After choosing [b]No[/b] to start without EAC, the launcher will run [b]SM2-EAC-Patcher.exe[/b], which requires Administrator privileges to patch the game at runtime.  
+   Obviously, when the UAC prompt appears, you should press [b]Yes[/b].
+6. Done. You can use Cheat Engine, any Trainer or whatever you want now, but don't try to join public games or PvP, you will be kicked out.  
+
+[size=150][b]Troubleshooting[/b][/size]
+[b][size=120]What to do if the game detects "modded files" when starting with EAC[/size][/b]
+Right-click on the game in Steam, choose [b]Properties...[/b], open the [b]Installed Files[/b] tab and execute [b]Verify integrity of the game files[/b].  
+[spoiler=screenshot][img]https://github.com/igromanru/SM2-EAC-Bypass-Doc/raw/master/Resources/images/verify_integrity.png[/img][/spoiler]
+
+[i]If you're not on Steam, use Google to find out how to verify the file integrity there.[/i]
+Then, even while it's running, open [b]/(game directory)/EasyAntiCheat/[/b] directory and delete the [b]Settings.bak[/b], if it exists.  
+After the integrity check is done, reinstall the EAC Launcher and Patcher.
+
+[b][size=120]The Launcher doesn't work after game update[/size][/b]
+After each game update, you have to replace the original [b]Warhammer 40000 Space Marine 2.exe[/b] with the Launcher.
+See [b]How to use[/b] section above.
+
+[size=150][b]Cheat Engine Guide[/b][/size]
+I was planning to write a guide on what is possible to do with Cheat Engine in the game, but I have no idea if I will find the time to finish it.
+For now, I have made Custom Types and a series of video tutorials for a few things.
+Credits go to people in the [url=https://fearlessrevolution.com/viewtopic.php?f=5&t=31139]Warhammer 40,000: Space Marine 2 Trainer Thread[/url] who found out how to find values easy in the game with group-search and [url=https://fearlessrevolution.com/memberlist.php?mode=viewprofile&u=63962]doobiedoo[/url] who contributed, bundled the information and keeps the thread alive for new players.
+
+[b][size=120]Custom Types[/size][/b]
+[b]SM2 Default Type[/b] for values that are stored as [i]value * 8 + 1[/i].
+[b]SM2 None-Zero Type[/b] for [i](value - 1) * 8 + 1[/i].
+[url]https://gist.github.com/igromanru/722acaf7c94dd4ca83f0d86c5490dded[/url]
+
+[b][size=120]Video Tutorials[/size][/b]
+[spoiler=Click to open][media]https://www.youtube.com/watch?v=XJwlXrdPnzM[/media]
+[media]https://www.youtube.com/watch?v=4hM799UBrA0[/media]
+[media]https://www.youtube.com/watch?v=3ru4vzSkQi8[/media]
+[media]https://www.youtube.com/watch?v=rpHXMpDjk00[/media][/spoiler]
