@@ -50,8 +50,8 @@ Then, even while it's running, open [b]/(game directory)/EasyAntiCheat/[/b] dire
 After the integrity check is done, reinstall the EAC Launcher and Patcher.
 
 [b][size=120]The Launcher doesn't work after game update[/size][/b]
-After each game update, you have to replace the original [b]Warhammer 40000 Space Marine 2.exe[/b] with the Launcher.
-See [b]How to use[/b] section above.
+After each game update, you have to reinstall the Bypass.
+Follow the steps in [b]How to install[/b] section above.
 
 [size=150][b]Cheat Engine Guide[/b][/size]
 I was planning to write a guide on what is possible to do with Cheat Engine in the game, but I lost the interest in the game before that.  
