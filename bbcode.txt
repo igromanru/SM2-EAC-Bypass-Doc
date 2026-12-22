@@ -17,18 +17,17 @@ According to the latest information, it seems like it's possible to play with fr
 But I haven't tested it myself.
 
 [size=150][b]How to install[/b][/size]
+[b]Hint:[/b] You will have to reinstall the launcher after each game update!
 [b][size=120]Steam[/size][/b]
 1. Download the latest [b]SM2-EAC-Launcher_v(x.y.z)_Steam.zip[/b] archive. (Password: [i]fearless[/i])
 2. Extract the archive somewhere and copy and replace [b]Warhammer 40000 Space Marine 2.exe[/b] in the game's installation directory with the downloaded one.  
-   Default path: C:\Program Files (x86)\Steam\steamapps\common\Space Marine 2\
+   Default path: [i]C:\Program Files (x86)\Steam\steamapps\common\Space Marine 2\[/i]
 
 [b][size=120]Xbox / Gamepass[/size][/b]
 1. Download the latest [b]SM2-EAC-Launcher_v(x.y.z)_Xbox.zip[/b] archive. (Password: [i]fearless[/i])
-2. In the game's installation directory, rename the [b]start_protected_game.exe[/b] to [b]start_protected_game_.exe[/b]  
-   Common path: C:\XboxGames\Warhammer 40,000- Space Marine 2\
+2. In the game's installation directory, rename the [b]start_protected_game.exe[/b] to [b]start_protected_game_.exe[/b] (Important! The name must match!)
+   Common path: [i]C:\XboxGames\Warhammer 40,000 - Space Marine 2\[/i]
 3. Extract the archive somewhere and copy my launcher [b]start_protected_game.exe[/b] into the game's installation directory.
-
-[b]Hint:[/b] You will have to reinstall the launcher after each game update!
 
 [size=150][b]How to use[/b][/size]
 1. Launch the game as usual over the platform you use or shortcut. 

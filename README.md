@@ -26,7 +26,7 @@ But I haven't tested it myself.
 ### Xbox / Gamepass
 1. Download **SM2-EAC-Launcher_v(x.y.z)_Xbox.zip** archive from latest [release](https://github.com/igromanru/SM2-EAC-Bypass-Doc/releases).
 2. In the game's installation directory, rename the **start_protected_game.exe** to **start_protected_game_.exe**   
-Common path: `C:\XboxGames\Warhammer 40,000- Space Marine 2\`  
+Common path: `C:\XboxGames\Warhammer 40,000 - Space Marine 2\`  
 3. Extract the archive somewhere and copy my launcher **start_protected_game.exe** into the game's installation directory.   
 
 ### Hint
